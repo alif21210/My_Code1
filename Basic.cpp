@@ -101,4 +101,17 @@ char k int a convert
     tarpor ei binary ke string convert kora jabe to_string(); function diye
 
 
+    ~gap soho input neuyar jonno
+
+    int t;
+    cin>> t;
+    cin.ignore(); // space pelei porer line jabe na
+
+    while(t--)
+    {
+        string s;
+        getline(cin, s); // space soho input nibe
+    }
+
+
 */

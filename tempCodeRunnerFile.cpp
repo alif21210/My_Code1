@@ -1,47 +1,15 @@
-#include <bits/stdc++.h>
-using namespace std;
-int main()
-{
-    int t;
-    cin >> t;
 
-    while (t--)
-    {
-        int n,i,multi=1;
+{
+    
+        int i,n;
         cin>>n;
         int arr[n];
-
+        int flag=0;
         for(i=0; i<n; i++)
         {
             cin>>arr[i];
-            multi = multi*arr[i];
-        }
-
-        int culti =1,k=-1;
-        bool flag = false;
-
-        for(i=0; i<n; i++)
-        {
-            culti = culti*arr[i];
-            multi = multi/arr[i];
-            if(culti == multi)
+            if(arr[i]==0)
             {
-                flag = true;
-                k=i;
-                break;
+                flag++;
             }
         }
-
-        if(flag == true)
-        {
-            cout<<k+1<<endl;
-        }
-        else{
-            cout<<k<<endl;
-        }
-        
-
-    }
-
-    return 0;
-}
