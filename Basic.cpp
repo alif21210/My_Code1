@@ -113,5 +113,10 @@ char k int a convert
         getline(cin, s); // space soho input nibe
     }
 
+    ~ char a ke 1 convert, z ke 26 convert
+
+    char ch = 'a';
+    int x = ch - 'a' + 1;
+
 
 */
