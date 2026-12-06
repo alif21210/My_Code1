@@ -124,6 +124,14 @@ int main()
         });
    
    */
+
+   /*
+        a = 1;
+        
+        char as = 'a';
+        int num = as - 'a' + 1; 
+   
+   */
     
     return 0;
 }
